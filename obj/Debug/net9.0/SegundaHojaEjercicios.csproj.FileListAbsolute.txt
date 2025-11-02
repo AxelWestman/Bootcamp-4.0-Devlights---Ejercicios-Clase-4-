@@ -1,0 +1,14 @@
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/bin/Debug/net9.0/SegundaHojaEjercicios
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/bin/Debug/net9.0/SegundaHojaEjercicios.deps.json
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/bin/Debug/net9.0/SegundaHojaEjercicios.runtimeconfig.json
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/bin/Debug/net9.0/SegundaHojaEjercicios.dll
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/bin/Debug/net9.0/SegundaHojaEjercicios.pdb
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.GeneratedMSBuildEditorConfig.editorconfig
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.AssemblyInfoInputs.cache
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.AssemblyInfo.cs
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.csproj.CoreCompileInputs.cache
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.dll
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/refint/SegundaHojaEjercicios.dll
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.pdb
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/SegundaHojaEjercicios.genruntimeconfig.cache
+/var/home/AxelW/Escritorio/bootcampDevLight/SegundaHojaEjercicios/obj/Debug/net9.0/ref/SegundaHojaEjercicios.dll
